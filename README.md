@@ -28,7 +28,7 @@ This is a private npm registry using Verdaccio, configured for deployment on Ren
    - **Runtime**: Node.js
    - **Build Command**: `npm install`
    - **Start Command**: `npm start`
-   - **Environment Variables**: Add `PORT` with a value, e.g., 10000 (Render will set this automatically). Also, modify `listen` in config.yaml to `0.0.0.0:${PORT}` for Render.
+   - **Environment Variables**: Add `PORT` (Render sets this) and `HOST=0.0.0.0` for binding to all interfaces.
 
 5. Deploy.
 

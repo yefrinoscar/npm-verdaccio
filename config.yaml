@@ -15,4 +15,4 @@ packages:
     publish: $authenticated
     unpublish: $authenticated
     proxy: npmjs
-listen: localhost:4874
+listen: ${HOST:-localhost}:${PORT:-4873}
