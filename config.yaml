@@ -1,0 +1,18 @@
+storage: ./storage
+plugins: ./plugins
+web:
+  title: Verdaccio
+  enable: true
+auth:
+  htpasswd:
+    file: ./htpasswd
+uplinks:
+  npmjs:
+    url: https://registry.npmjs.org/
+packages:
+  '**':
+    access: $all
+    publish: $authenticated
+    unpublish: $authenticated
+    proxy: npmjs
+listen: localhost:4874
